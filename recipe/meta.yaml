@@ -3,7 +3,7 @@
 
 package:
   name: r-randomizr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 6a06f7fdd7ca1cd4a4cd9ac64b849d08e75fad2b10c3d40b9afc4261abbd8824
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
